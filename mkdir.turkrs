@@ -1,0 +1,31 @@
+clap kütüphanesinden Parser'ı kullan.
+std kütüphanesinden fs modülünü kullan.
+std kütüphanesinden path modülünden PathBuf'ı kullan.
+std kütüphanesinden process modülünü kullan.
+
+#[derive(Parser)]
+#[command(name = "mkdir", about = "Dizin oluşturucu")]
+
+yapi Cli basla
+    #[arg(short,long)]
+    mantıksal olarak parents
+    Dizi<PathBuf> olarak paths
+bitir
+
+ana fonksiyonunu tanımla
+    argumanlar adında Cli::parse() değerinde değişken oluştur.
+
+    argumanlar.paths dizisindeki her yol için dön
+        eğer argumanlar.parents doğru'ya eşitse
+            if let Err(hata) = fs::create_dir_all(yol) {
+                "Hata ({yol:?}): {hata}" hata yazdır.
+                process::exit(1);
+            }
+            yoksa
+                if let Err(hata) = fs::create_dir(yol) {
+                    "Hata ({yol:?}): {hata}" hata yazdır.
+                    process::exit(1);
+            }
+            bitir
+        bitir
+    bitir
