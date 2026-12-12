@@ -68,7 +68,7 @@ cp target/release/TurkishRS ./turkishrs
 ./turkishrs hello.turkrs --kod-goster
 ```
 
-**4. Cross-compile a static binary for ARM64 / PatiOS (`--hedef`):**
+**4. Cross-compile a static binary for ARM64 Systems (`--hedef`):**
 ```bash
 ./turkishrs mkdir.turkrs --hedef <target> (example: aarch64-unknown-linux-musl)
 ```
@@ -113,6 +113,15 @@ bitir
 ## Syntax & Sentence Patterns Reference
 
 You can find Syntax & Sentence Patterns at [Syntax](SYNTAX.md) file.
+
+## Usage of AI
+AI has been used for;
+- architecture build,
+- research about Rust,
+- debugging
+- Example codes
+
+*i did not copy-paste the full code*
 
 ## License
 
