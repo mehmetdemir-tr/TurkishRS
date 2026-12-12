@@ -77,7 +77,7 @@ fn harici_paketleri_bul(rust_kodu: &str) -> Vec<String> {
 }
 
 fn rustc_ile_derle(rust_kodu: &str, cikti_adi: &str, hedef: Option<&str>) {
-    let gecici_rs = "/tmp/turkishrs_tekil.rs";
+    let gecici_rs = "/tmp/turkishrs.rs";
     fs::write(gecici_rs, rust_kodu).expect("Geçici Rust dosyası yazılamadı!");
 
     let mut komut = Command::new("rustc");
