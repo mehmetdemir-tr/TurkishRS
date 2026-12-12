@@ -1,0 +1,56 @@
+{
+  "name": "turkishrs",
+  "displayName": "TurkishRS - Turkish Rust Language",
+  "description": "Natural Turkish sentence syntax support, syntax highlighting, and code snippets for Rust (.turkrs)",
+  "version": "0.1.0",
+  "publisher": "mehmetdemir-tr",
+  "license": "GPL-3.0",
+  "icon": "assets/logo.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mehmetdemir-tr/TurkishRS"
+  },
+  "keywords": [
+    "turkish",
+    "rust",
+    "turkishrs",
+    "turkrs",
+    "syntax-highlighting"
+  ],
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "turkishrs",
+        "aliases": [
+          "TurkishRS",
+          "turkishrs"
+        ],
+        "extensions": [
+          ".turkrs",
+          ".trrs"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "turkishrs",
+        "scopeName": "source.turkishrs",
+        "path": "./syntaxes/turkishrs.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "turkishrs",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

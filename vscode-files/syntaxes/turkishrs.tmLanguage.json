@@ -1,0 +1,93 @@
+{
+  "$schema": "https://githubusercontent.com/mehmetdemir-tr/TurkishRS",
+  "name": "TurkishRS",
+  "scopeName": "source.turkishrs",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#attributes" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#actions" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.turkishrs",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.turkishrs",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "attributes": {
+      "patterns": [
+        {
+          "name": "meta.attribute.turkishrs",
+          "begin": "#!?\\[",
+          "end": "\\]"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.turkishrs",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.turkishrs",
+          "match": "\\\\."
+        },
+        {
+          "name": "variable.other.interpolated.turkishrs",
+          "match": "\\{[^}]+\\}"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.turkishrs",
+          "match": "\\b[0-9]+(\\.[0-9]+)?('[a-zA-ZğüşıöçĞÜŞİÖÇ]+)?\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.turkishrs",
+          "match": "\\b(eğer|değilse|yoksa|için|dön|kadar|küçükken|büyükse|küçükse|eşitse|eşit|basla|bitir|döndür|kullan|sadece|sistemlerde)\\b"
+        },
+        {
+          "name": "storage.modifier.turkishrs",
+          "match": "\\b(değiştirilebilir|adında|değerinde|değerini|parametreleriyle|döndüren|kütüphanesinden|modülünden|modülünü|dizisine|dizisindeki|dosyasına|dosyasını|her|olarak|ile)\\b"
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "storage.type.turkishrs",
+          "match": "\\b(tamsayı|tamsayi|büyük_tamsayı|buyuk_tamsayi|imzasız|imzasiz|boyut|ondalık|ondalik|mantıksal|mantiksal|Metin|metin|Yol|yol|boşluk|bosluk|yapı|yapi|Dizi|Secenek)\\b"
+        },
+        {
+          "name": "constant.language.boolean.turkishrs",
+          "match": "\\b(doğru|dogru|yanlış|yanlis|Yok)\\b"
+        }
+      ]
+    },
+    "actions": {
+      "patterns": [
+        {
+          "name": "support.function.turkishrs",
+          "match": "\\b(tanımla|oluştur|yazdır|hata|oku|ekle|yaz|yap|artır|kullanıcıdan|fonksiyonunu|klasör|dizi|değişken)\\b"
+        }
+      ]
+    }
+  }
+}

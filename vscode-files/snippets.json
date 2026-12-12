@@ -1,0 +1,90 @@
+{
+  "Ana Fonksiyon": {
+    "prefix": "ana",
+    "body": [
+      "ana fonksiyonunu tanımla",
+      "\t$0",
+      "bitir"
+    ],
+    "description": "TurkishRS ana program bloğu oluşturur"
+  },
+  "Fonksiyon Tanımla": {
+    "prefix": "fonk",
+    "body": [
+      "${1:param} ${2:tamsayı} parametreleriyle ${3:tamsayı} döndüren ${4:fonksiyon_adi} fonksiyonunu tanımla",
+      "\t$0",
+      "bitir"
+    ],
+    "description": "Parametreli ve dönüş değerli fonksiyon tanımlar"
+  },
+  "Yapı (Struct) Tanımla": {
+    "prefix": "yapi",
+    "body": [
+      "yapı ${1:Isim} basla",
+      "\t${2:tamsayı} olarak ${3:alan_adi}",
+      "bitir"
+    ],
+    "description": "Yeni bir veri yapısı (struct) tanımlar"
+  },
+  "Değişken Oluştur": {
+    "prefix": "deg",
+    "body": [
+      "${1:isim} adında ${2:deger} değerinde değişken oluştur."
+    ],
+    "description": "Sabit değişken oluşturur"
+  },
+  "Değiştirilebilir Değişken": {
+    "prefix": "degmut",
+    "body": [
+      "${1:isim} adında ${2:deger} değerinde değiştirilebilir değişken oluştur."
+    ],
+    "description": "Değiştirilebilir (mut) değişken oluşturur"
+  },
+  "Kullanıcıdan Oku": {
+    "prefix": "oku",
+    "body": [
+      "kullanıcıdan ${1:degisken} adında metin oku."
+    ],
+    "description": "Terminalden kullanıcı girdisi alır"
+  },
+  "Dizi Oluştur": {
+    "prefix": "dizi",
+    "body": [
+      "${1:liste} adında dizi oluştur.",
+      "${1:liste} dizisine ${2:eleman} ekle."
+    ],
+    "description": "Yeni dizi oluşturur ve eleman ekler"
+  },
+  "Eğer Koşulu": {
+    "prefix": "eger",
+    "body": [
+      "eğer ${1:degisken} ${2:10}'dan ${3|büyükse,küçükse,eşitse|}",
+      "\t$0",
+      "bitir"
+    ],
+    "description": "Koşul bloğu oluşturur"
+  },
+  "Sayı Döngüsü": {
+    "prefix": "don",
+    "body": [
+      "${1:1}'den ${2:10}'a kadar ${3:i} ile dön",
+      "\t$0",
+      "bitir"
+    ],
+    "description": "Belirli aralıkta döngü oluşturur"
+  },
+  "Yazdır": {
+    "prefix": "yaz",
+    "body": [
+      "\"${1:Mesaj}\" yazdır."
+    ],
+    "description": "Ekrana metin yazdırır"
+  },
+  "Hata Yazdır": {
+    "prefix": "hatayaz",
+    "body": [
+      "\"${1:Hata mesajı}\" hata yazdır."
+    ],
+    "description": "Hata çıktısına (stderr) metin yazdırır"
+  }
+}

@@ -1,0 +1,8 @@
+src/**
+target/**
+.git/**
+.gitignore
+Cargo.toml
+Cargo.lock
+*.turkrs
+turkishrs
