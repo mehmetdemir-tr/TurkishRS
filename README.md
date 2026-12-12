@@ -6,6 +6,9 @@
 
 <p align="center">Write with only sentences, free & open source. Pure power of Rust.</p>
 
+## Why did I built this?
+I built this because sometimes in plain C or Rust, i was copy-pasting the code without even looking for a second. Then, i realized that writing in Turkish syntax (translating from plain C to Turkish C) was fun, making me away from AI (because technically AI Models don't know about it unless you gave the macro or syntax file to it, i didnt do that too)
+
 <h2>Features</h2>
 
 <table>
