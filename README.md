@@ -1,4 +1,8 @@
 <p align="center">
+    <img src="assets/1797146064637.jpg" alt="Banner 2"/>
+</p>
+
+<p align="center">
     <img src="assets/logo.png" alt="Logo" width="250" height="250" />
 </p>
 
