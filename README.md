@@ -125,7 +125,7 @@ ana fonksiyonunu tanımla
 bitir
 ```
 
-#### BİLGİ: Sözdizimi referanslarını [SYNTAX-TR.md](SYNTAX-TR.md) dosyasında bulabilirsiniz.
+#### BİLGİ: Sözdizimi referanslarını [SYNTAX.md](SYNTAX.md) dosyasında bulabilirsiniz.
 
 ## Yapay Zeka Kullanımı
 Y.Z şu amaçlarla kullanılmıştır;
