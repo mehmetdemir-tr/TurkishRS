@@ -1,3 +1,5 @@
+## Available Languages: [Turkish README](README-tr.md)
+
 <p align="center">
     <img src="assets/1797146064637.jpg" alt="Banner 2"/>
 </p>
