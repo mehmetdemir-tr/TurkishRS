@@ -6,7 +6,7 @@
     <img src="assets/logo.png" alt="Logo" width="250" height="250" />
 </p>
 
-## For Turkish README: [Turkish README](README-tr.md)
+<h1>For English README: [README](README-eng.md)</h1>
 
 <h1 align="center">TurkishRS - Turkish Rust Language</h1>
 
