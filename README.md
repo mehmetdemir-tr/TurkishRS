@@ -1,63 +1,71 @@
-<p align="center">
-    <img src="assets/1797146064637.jpg" alt="Banner 2"/>
+
+<p align="right">
+  <a href="README-ENG.md">
+    <img src="https://shields.io" alt="English README" />
+  </a>
 </p>
 
 <p align="center">
     <img src="assets/logo.png" alt="Logo" width="250" height="250" />
 </p>
 
-## For English README: [README](README-eng.md)
-<h1 align="center">TurkishRS - Turkish Rust Language</h1>
 
-<p align="center">Write with only sentences, free & open source. Pure power of Rust.</p>
+<h1 align="center">TurkishRS - Türkçe Rust Dili</h1>
 
-## Why did I built this?
-I built this because sometimes in plain C or Rust, i was copy-pasting the code without even looking for a second. Then, i realized that writing in Turkish syntax (translating from plain C to Turkish C) was fun, making me away from AI (because technically AI Models don't know about it unless you gave the macro or syntax file to it, i didnt do that too)
+<p align="center">Cümleler ile yazın, açık kaynak ve hızlı, Rust'ın saf gücü</p>
 
-<h2>Features</h2>
+## Bu projeyi neden geliştirdim
+Bunu geliştirdim çünkü bazen C veya Rust’ta, bir saniye bile bakmadan kodu kopyalayıp yapıştırıyordum. Sonra, Türkçe sözdizimiyle yazmanın (düz C’den Türkçe C’ye çevirmenin) eğlenceli olduğunu fark ettim; bu da beni yapay zekadan uzaklaştırdı (çünkü teknik olarak yapay zeka modelleri, makro veya sözdizimi dosyasını vermediğiniz sürece bunu bilmez; ben de bunu yapmadım).
+
+<h2>Özellikleri</h2>
 
 <table>
   <tr>
     <td width="50%">
-      <strong>100% Natural Turkish Sentence Syntax</strong><br />
-      Write your code with grammatical Turkish sentences instead of English words.
+      <strong>100% Doğal Türkçe Cümle Sözdizimi</strong><br />
+      İngilizce kelimeler yerine kurallı Türkçe cümleleri ile yazın
     </td>
     <td width="50%">
-      <strong>Suffix-Aware Morphological Parser</strong><br />
-      Write with a built-in apostrophe (<code>'</code>) suffix stripper (such as <code>5'ten</code> instead of <code>from five</code>, <code>HashMap'i</code> instead of <code>HashMap</code>, and <code>10'a</code> instead of <code>to 10</code>).
+      <strong>Morfolojik Ayrıştırıcı</strong><br />
+     Gömülü olarak gelen ayrıştırıcı ile tırnak kullanarak yazabilirsiniz (örneğin, <code>from five</code> yerine <code>5'ten</code>, <code>HashMap</code> yerine <code>HashMap'i</code> ve <code>to 10</code> yerine <code>10'a</code> gibi).
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <strong>ARM64 / Musl Cross-Compilation</strong><br />
-      Supports <code>--hedef aarch64-unknown-linux-musl</code> out of the box to produce statically linked binaries for Raspberry Pi and embedded Linux distributions.
+      <strong>ARM64 / Musl Derleyicisi</strong><br />
+     Gömülü ARM64 / Musl derleyicisini destekler.
     </td>
     <td width="50%">
-      <strong>Turkish Compiler Diagnostics</strong><br />
-      Translates common <code>rustc</code> syntax and type errors into clear, beginner-friendly Turkish explanations.
+      <strong>Türkçe Derleyici Mesajları</strong><br />
+      Yaygın <code>rustc</code> sözdizimi ve tür hatalarını, anlaşılır ve yeni başlayanlar için uygun Türkçe açıklamalara dönüştürür.
     </td>
   </tr>
 </table>
 
-## How It Works
+## Nasıl Çalışır?
 
 
 ```mermaid
 flowchart LR
-    A["<b>source.turkrs</b><br/><i>Turkish Sentences</i>"] --> B["<b>TurkishRS</b><br/><i>Parser</i>"]
-    B --> C["<b>Native Machine Code</b><br/><i>x86_64 / ARM64 ELF</i>"]
-    B -. "--kod-goster" .-> D["<b>Standard Rust Code</b><br/><i>(.rs output)</i>"]
+    A["<b>source.turkrs</b><br/><i>Türkçe Cümleler</i>"] --> B["<b>TurkishRS</b><br/><i>İşleyicisi</i>"]
+    B --> C["<b>Makine kodu</b><br/><i>x86_64</i>"]
+    B -. "--kod-goster" .-> D["<b>Standart Rust Kodu</b><br/><i>(.rs output)</i>"]
 ```
 
 ---
 
 
-## Install it / Build it
+## İnşa et / Yükle
 
-🔴 **WARNING:** Make sure you have **Rust (`rustc` and `cargo`)** installed on your system.
+<p align="center">
+    <img src="assets/1797146064637.jpg" alt="Banner 2"/>
+</p>
 
-## Install
-**1. Clone the repository and build the TurkishRS compiler:**
+
+🔴 **UYARI:** **Rust (`rustc` ve `cargo`)** paketlerinin sisteminizde kurulu olduğundan **emin** olun.
+
+## Kurulum
+**1. Repo'yu klonlayın ve derleyiciyi inşa edin:**
 ```bash
 git clone https://github.com/mehmetdemir-tr/TurkishRS
 cd TurkishRS
@@ -65,24 +73,23 @@ cargo build --release
 cp target/release/TurkishRS ./turkishrs
 ```
 
-**2. Compile and run any `.turkrs` source file:**
+**2. Herhangi bir `.turkrs` dosyasını derleyin ve çalıştırın:**
 ```bash
 ./turkishrs <file>.turkrs
 ./hello
 ```
 
-**3. Inspect the generated standard Rust code (`--kod-goster`):**
+**3. Standart rust kodunu inceleyin (`--kod-goster`):**
 ```bash
 ./turkishrs hello.turkrs --kod-goster
 ```
 
-**4. Cross-compile a static binary for ARM64 Systems (`--hedef`):**
+**4. Cross-Compile (`--hedef`):**
 ```bash
 ./turkishrs mkdir.turkrs --hedef <target> (example: aarch64-unknown-linux-musl)
 ```
 
-## Example code (`mkdir.turkrs`)
-
+## Örnek kod (`mkdir.turkrs`):
 
 ```turkrs
 clap kütüphanesinden Parser'ı kullan.
@@ -118,19 +125,17 @@ ana fonksiyonunu tanımla
 bitir
 ```
 
-## Syntax & Sentence Patterns Reference
+#### BİLGİ: Sözdizimi referanslarını [SYNTAX-TR.md](SYNTAX-TR.md) dosyasında bulabilirsiniz.
 
-You can find Syntax & Sentence Patterns at [Syntax](SYNTAX.md) file.
+## Yapay Zeka Kullanımı
+Y.Z şu amaçlarla kullanılmıştır;
+- Mimari inşası,
+- Rust hakkında araştırma,
+- Hata Ayıklama
+- Örnek kodlar
 
-## Usage of AI
-AI has been used for;
-- architecture build,
-- research about Rust,
-- debugging
-- Example codes
+*Kopyala-Yapıştır yapmadım.*
 
-*i did not copy-paste the full code*
+## Lisans
 
-## License
-
-This project is licensed under the **GNU GPL v3.0 (General Public License)**. The source code is completely open-source and may be freely used, modified, and distributed under the terms of this license.
+Bu proje **[GNU GPL v3.0 (General Public License](LICENSE)** altında lisanslanmıştır. Kaynak kod lisans kapsamında kullanılabilir, modifiye edilebilir ve incelenebilir.
